@@ -55,7 +55,7 @@ _Questions are sorted by popularity_
 * How can we get people to trust AI applications even in critical situations? (Refinement needed)
    - in 1999, 63% of Internet users said they would not buy online for fear of unwanted junk emails. “The risks […] outweigh the benefits when a consumer fears exploitation of his […] identity.” (Dayal, Landesberg & Zeisser, 1999).
 
-Further questions:
+Further research questions:
 
 * What is the impact on customer relations of a company if the company is starting to gather customers accessible meta-data?
 
