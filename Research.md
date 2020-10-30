@@ -48,11 +48,14 @@ _Questions are sorted by popularity_
    - helpful to examine individual difference variables, such as culture and whether customers regard AI as a servant or partner
    - perceived autonomy may be less relevant for utilitarian product choices than for hedonic ones, because of differential links to customers’ identity
 
-* How can we make people trust AI systems?
+* How can we make people trust AI systems? (Refinement needed)
    - Currently, AI applications are struggling with problems such as a lack of empathy and feeling – at least that's how the users of these systems see it. Especially when it comes to tasks that can have serious consequences or are "salient for their identity" (Davenport et al., 2020)
    - it can be assumed that as soon as a broader acceptance of these systems is established, research in the areas of AI usage and AI post-adoption will be much easier.
    - Although research clearly shows that AI outperforms human error rates in "intuitive" (Hofman et al., 2020) fields (e.g. image classification (He, Zhang, Ren & Sun, 2015)), the fear of being misunderstood remains.
-* How can we get people to trust AI applications even in critical situations?
+* How can we get people to trust AI applications even in critical situations? (Refinement needed)
+   - How can we 
+       - build trust from a marketing perspective? 
+       - Ensure that the customer has the full control all the time?
    - in 1999, 63% of Internet users said they would not buy online for fear of unwanted junk emails. “The risks […] outweigh the benefits when a consumer fears exploitation of his […] identity.” (Dayal, Landesberg & Zeisser, 1999).
 
 
