@@ -53,11 +53,13 @@ _Questions are sorted by popularity_
    - it can be assumed that as soon as a broader acceptance of these systems is established, research in the areas of AI usage and AI post-adoption will be much easier.
    - Although research clearly shows that AI outperforms human error rates in "intuitive" (Hofman et al., 2020) fields (e.g. image classification (He, Zhang, Ren & Sun, 2015)), the fear of being misunderstood remains.
 * How can we get people to trust AI applications even in critical situations? (Refinement needed)
-   - How can we 
-       - build trust from a marketing perspective? 
-       - Ensure that the customer has the full control all the time?
    - in 1999, 63% of Internet users said they would not buy online for fear of unwanted junk emails. “The risks […] outweigh the benefits when a consumer fears exploitation of his […] identity.” (Dayal, Landesberg & Zeisser, 1999).
 
+Further questions:
+
+- How can we ...
+   - build trust from a marketing perspective? 
+   - ensure that the customer has the full control all the time?
 
 **References**
 
