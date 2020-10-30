@@ -38,7 +38,7 @@ _Questions are sorted by popularity_
 * How AI influences the customer experience (Shankar, 2018)
 * How AI-enhanced price promotions influence the buying intention (Shankar, 2018)
 
-* how AI improve the customers’ feelings of autonomy in choice settings (Davenport et al., 2020)
+* How AI improve the customers’ feelings of autonomy in choice settings (Davenport et al., 2020)
    - how AI enhanced marketing activities can improve the feeling of autonomy  
    - factors that influence the perceived autonomy of customers in AI-mediated choice settings
    - customers might perceive a loss of autonomy if AI can substan- tially predict their preferences
@@ -48,8 +48,22 @@ _Questions are sorted by popularity_
    - helpful to examine individual difference variables, such as culture and whether customers regard AI as a servant or partner
    - perceived autonomy may be less relevant for utilitarian product choices than for hedonic ones, because of differential links to customers’ identity
 
+* How can we make people trust AI systems?
+   - Currently, AI applications are struggling with problems such as a lack of empathy and feeling – at least that's how the users of these systems see it. Especially when it comes to tasks that can have serious consequences or are "salient for their identity" (Davenport et al., 2020)
+   - it can be assumed that as soon as a broader acceptance of these systems is established, research in the areas of AI usage and AI post-adoption will be much easier.
+   - Although research clearly shows that AI outperforms human error rates in "intuitive" (Hofman et al., 2020) fields (e.g. image classification (He, Zhang, Ren & Sun, 2015)), the fear of being misunderstood remains.
+* How can we get people to trust AI applications even in critical situations?
+   - in 1999, 63% of Internet users said they would not buy online for fear of unwanted junk emails. “The risks […] outweigh the benefits when a consumer fears exploitation of his […] identity.” (Dayal, Landesberg & Zeisser, 1999).
+
+
 **References**
 
 * Shankar, V. (2018). How Artificial Intelligence (AI) is Reshaping Retailing. Journal of Retailing, 94(4), vi–xi. https://doi.org/10.1016/S0022-4359(18)30076-9
 * Davenport, T., Guha, A., Grewal, D., & Bressgott, T. (2020). How artificial intelligence will change the future of marketing. Journal of the Academy of Marketing Science, 48(1), 24–42
 * De Bruyn, A., Viswanathan, V., Beh, Y. S., Brock, J. K.-U., & von Wangenheim, F. (2020). Artificial intelligence and marketing: Pitfalls and opportunities. Journal of Interactive Marketing, 51, 91–105.
+* Hofmann, P., Jöhnk, J., Protschky, D. & Urbach, N. (2020, March 9 - 11). 
+“Developing Purposeful AI Use Cases - A Structured Method and Its Application in Project Management”. 15th International Conference on Wirtschaftsinformatik (WI), Potsdam, Germany, 33–49.
+* Dayal, S., Landesberg, H., Zeisser, M. (1999).
+“How to build trust online”, Marketing Management; Chicago Bd. 8, Ausg. 3, 64.
+* He, K., Zhang, X., Ren, S., Sun, J. (2015, December).
+“Delving deep into rectifiers: Surpassing humanlevel performance on imagenet classification”. Proceedings of the IEEE International Conference on Computer Vision (ICCV), Santiago, Chile.
