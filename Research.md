@@ -57,9 +57,9 @@ _Questions are sorted by popularity_
 
 Further questions:
 
-- How can we ...
-   - build trust from a marketing perspective? 
-   - ensure that the customer has the full control all the time?
+* What is the impact on customer relations of a company if the company is starting to gather customers accessible meta-data?
+
+* What are the most important factors influencing purchase recommendations on e-commerce platforms to increase both revenue and customer experience?
 
 **References**
 
