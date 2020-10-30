@@ -57,12 +57,27 @@ _Questions are sorted by popularity_
 
 Further research questions:
 
-* What is the impact on customer relations of a company if the company is starting to gather customers accessible meta-data?
+- What is the impact on customer relations of a company if the company is starting to gather customers accessible meta-data?
 
-* What are the most important factors influencing purchase recommendations on e-commerce platforms to increase both revenue and customer experience?
+- What are the most important factors influencing purchase recommendations on e-commerce platforms to increase both revenue and customer experience?
+
+- How can companies establish a data source with a large variety and also large volume and velocity? (Libai et al., 2020)
+
+- How to train GANs on generating attractive promotion mails for different customers types. (Libai et al., 2020) (hard to do)
+
+- How to train GANs on generating CRM service interactions. (Libai et al., 2020) (hard to do)
+
+- How to use external data resources to precisely target possible opportunities for customer acquisition? (Libai et al., 2020)
+
+- How to identifying (product) trends?
+
+- How can AI be used to track habit-forming behavior and support firms in getting back to their customers in an opimated rythm?
+
+- How to use social networks data to obtain the perfect customers?
 
 **References**
 
+* Libai, B., Bart, Y., Gensler, S., Hofacker, C. F., Kaplan, A., Kötterheinrich, K., & Kroll, E. B. (2020). Brave New World? On AI and the Management of Customer Relationships. Journal of Interactive Marketing, 51, 44–56. https://doi.org/10.1016/j.intmar.2020.04.002
 * Shankar, V. (2018). How Artificial Intelligence (AI) is Reshaping Retailing. Journal of Retailing, 94(4), vi–xi. https://doi.org/10.1016/S0022-4359(18)30076-9
 * Davenport, T., Guha, A., Grewal, D., & Bressgott, T. (2020). How artificial intelligence will change the future of marketing. Journal of the Academy of Marketing Science, 48(1), 24–42
 * De Bruyn, A., Viswanathan, V., Beh, Y. S., Brock, J. K.-U., & von Wangenheim, F. (2020). Artificial intelligence and marketing: Pitfalls and opportunities. Journal of Interactive Marketing, 51, 91–105.
