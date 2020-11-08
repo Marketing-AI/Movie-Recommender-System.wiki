@@ -10,5 +10,19 @@ It applies a learning algorithm to filter and exploit the user’s features from
 ![image](https://user-images.githubusercontent.com/33202527/98470346-4f80ca80-21e5-11eb-9113-93babd9c5f6c.png)
 The system recommends or predicts what kind of items the user may prefer. This can be made either directly based on the dataset collected in information collection phase which could be mem- ory based or model based or through the system’s observed activities of the user
 
-
 Reference: Recommendation systems - Principles, methods and evaluation (Isinkaye, Folajimi, Ojokoh - 2015)
+
+# 2. Recommendation Techniques
+1. Content-based filtering
+2. Collaborative filtering
+* Memory based techniques
+* Model-based techniques
+3. Hybird filtering
+* Weighted hybridization
+* Switching hybridization
+* Cascade hybridization
+* Mixed hybridization
+* Feature combination
+* Feature augmentation
+
+# 3. Evaluation metrics for recommendation systems
