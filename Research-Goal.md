@@ -1,3 +1,8 @@
+# 1. Choosen question
+How to optimize the output of intelligent product recommendation systems using reinforcement learning by integrating user feedback?
+
+# 2. Sorted out questions
+_These questions were mostly sorted out due to their too wide problem area_
 1.	Optimizing the collaborative and content-based product recommendations
 	100 Teilnehmer
 	Kreuzen jeder Filme an
