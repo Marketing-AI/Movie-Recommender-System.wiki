@@ -14,9 +14,19 @@ Reference: Recommendation systems - Principles, methods and evaluation (Isinkaye
 
 # 2. Recommendation Techniques
 1. Content-based filtering
+* based on preferences of movies that were watched 
+* category-based
+* This method uses only information about the description and attributes of the items users has previously consumed to model user's preferences
+* In other words, these algorithms try to recommend items that are similar to those that a user liked in the past (or is examining in the present)
+* In particular, various candidate items are compared with items previously rated by the user and the best-matching items are recommended.
+
 2. Collaborative filtering
+* Other liked also this movie
+* Independent from the categories
+* This method makes automatic predictions (filtering) about the interests of a user by collecting preferences or taste information from many users (collaborating)
+* Example: if a person A has the same opinion as a person B on a set of items, A is more likely to have B's opinion for a given item than that of a randomly chosen person.
 * Memory based techniques
-* Model-based techniques
+* Model-based techniques (Association rule, Clustering, Decision tree, Artificial Neural network, Regression)
 3. Hybird filtering
 * Weighted hybridization
 * Switching hybridization
@@ -26,13 +36,6 @@ Reference: Recommendation systems - Principles, methods and evaluation (Isinkaye
 * Feature augmentation
 
 # 3. Evaluation metrics for recommendation systems
-1. Collaborative Filtering:
-Andere mochten auch diese Filme
-unabhängig von der Kategorie
-This method makes automatic predictions (filtering) about the interests of a user by collecting preferences or taste information from many users (collaborating). The underlying assumption of the collaborative filtering approach is that if a person A has the same opinion as a person B on a set of items, A is more likely to have B's opinion for a given item than that of a randomly chosen person.
 2. Content-Based Filtering
-Basierend auf den Filmen die du geschaut hast, empfehlen wir
-Sehr Kategorieabhängig
-This method uses only information about the description and attributes of the items users has previously consumed to model user's preferences. In other words, these algorithms try to recommend items that are similar to those that a user liked in the past (or is examining in the present). In particular, various candidate items are compared with items previously rated by the user and the best-matching items are recommended.
 3. Hybrid methods:
 Recent research has demonstrated that a hybrid approach, combining collaborative filtering and content-based filtering could be more effective than pure approaches in some cases. These methods can also be used to overcome some of the common problems in recommender systems such as cold start and the sparsity problem.
