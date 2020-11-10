@@ -30,8 +30,8 @@ Reference: [scrum explanation by Atlassian](https://www.atlassian.com/agile/scru
 # 5. Work packages
 The tasks of the project will all be allocated to one of the following work packages:
  
-* Organisation
+* Organization
 * Research
 * Conception
-* Implementation
+* Development
 * Finalization
